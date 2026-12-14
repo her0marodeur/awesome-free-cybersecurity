@@ -36,3 +36,4 @@ If you have any further resources, feel free to open a pull request.
 ## Threat Intelligence
 - [AttackIQ Academy](https://academy.attackiq.com/) (Cert) They provide free courses about MITRE ATT&CK, Purple Teaming and Breach SImulation. The courses have great production value and are full of knowledge.
 - [CTI Self Study Plan](https://medium.com/katies-five-cents/a-cyber-threat-intelligence-self-study-plan-part-1-968b5a8daf9a) A series of blog posts that talk about learning the basics of CTI on your own.
+- [QuorumProof 2026 MSP Vendor-Failure & Proof Index](https://quorumproof.com/index-2026/) Free public benchmark and open JSON dataset tracking 510 MSP/RMM CISA KEVs, 18,340 regulatory breach filings, 2,500 SMB DMARC audits, and 275 RFC 9116 security.txt probes.
